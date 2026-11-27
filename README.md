@@ -15,7 +15,21 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@0.15.3 create --template minimal --types ts --add prettier eslint mdsvex sveltekit-adapter="adapter:static" --install npm arzidava.com
+pnpm dlx sv@1.7.1 create --template minimal --types ts --add prettier eslint enhanced-img sveltekit-adapter="adapter:static" mdsvex="plugins:anchors,code-blocks,external-links,figures,page-data,toc,elements,callouts,citations,numbering,references,steps,tabs" --install pnpm .
+```
+
+## Adding features
+
+Add features to your project with `sv add`:
+
+```sh
+npx sv add
+```
+
+For example, to add Tailwind CSS:
+
+```sh
+npx sv add tailwindcss
 ```
 
 ## Developing
@@ -38,5 +52,3 @@ npm run build
 ```
 
 You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
