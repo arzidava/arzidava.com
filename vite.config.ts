@@ -35,7 +35,7 @@ export default defineConfig({
 				references(),
 				citations(),
 				numbering(),
-				page_data()
+				page_data({ excerpt: true })
 			]
 		}),
 		enhancedImages(),
